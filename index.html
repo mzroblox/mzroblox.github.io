@@ -1,140 +1,97 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090b14">
-<meta name="description" content="Zain — Roblox game developer. 400M+ career visits, past projects and what's next.">
-<title>Zain — Roblox Developer Portfolio</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08090d">
+<title>Zain — Roblox Developer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito:wght@600;700;800;900;1000&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#090b14;--panel:#111522;--panel2:#151b2b;--fg:#f7f8ff;--muted:#a0a8bd;--line:#ffffff18;--pink:#ff4d8d;--blue:#59a8ff;--purple:#9b7bff;--green:#4ce6a0;--mono:'DM Mono',monospace;--sans:Manrope,Arial,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 12% 10%,#4d75ff20,transparent 32%),radial-gradient(ellipse at 88% 24%,#ff4d8d18,transparent 30%),radial-gradient(ellipse at 50% 90%,#8b62ff13,transparent 35%)}
-body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.16;background-image:radial-gradient(#aab8e8 0.7px,transparent .8px);background-size:24px 24px;mask-image:linear-gradient(#000,transparent 90%)}
-a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 42px));margin:auto}
-.nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:17px;letter-spacing:-.06em}.brand-mark{width:29px;height:29px;border-radius:10px;background:linear-gradient(135deg,var(--pink),var(--purple) 55%,var(--blue));display:grid;place-items:center;box-shadow:0 5px 22px #875fff55;font-size:14px}
-.navlinks{display:flex;gap:25px;align-items:center;font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#b0b7c9}.navlinks a:hover{color:white}
-.nav-cta{padding:10px 15px;border:1px solid #ffffff30;border-radius:999px;background:#ffffff09;color:white}
-.hero{position:relative;min-height:620px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px;padding:72px 0 80px}
-.hero-copy{position:relative;z-index:1}.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #ffffff22;border-radius:999px;background:#ffffff08;color:#c6cce0;font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase}
-.pulse{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 12px var(--green);animation:pulse 1.8s infinite}
-h1{font-size:clamp(64px,9vw,112px);line-height:.91;letter-spacing:-.095em;margin:24px 0 20px;font-weight:900}
-h1 .grad{background:linear-gradient(100deg,#fff 5%,#b9c9ff 45%,#ff8db7 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero-desc{max-width:570px;color:#aeb6ca;font-size:14px;line-height:1.9}.hero-desc strong{color:#fff}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 18px;border-radius:13px;font-size:11px;font-weight:800;transition:transform .2s,box-shadow .2s,background .2s}
-.btn:hover{transform:translateY(-3px)}.btn-primary{background:linear-gradient(105deg,var(--pink),#9c68ff);box-shadow:0 8px 28px #bd4dba35}.btn-secondary{background:#ffffff0b;border:1px solid #ffffff25}
-.hero-art{min-height:390px;position:relative;display:grid;place-items:center}
-.orbit{position:absolute;width:340px;height:340px;border:1px solid #a9a8ff22;border-radius:50%;animation:spin 28s linear infinite}
-.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #ff83b42b;border-radius:50%;inset:28px}.orbit:after{inset:65px;border-color:#65b6ff28}
-.orb{position:absolute;border-radius:22px;display:grid;place-items:center;font-size:40px;box-shadow:0 18px 45px #0008;border:1px solid #ffffff30;backdrop-filter:blur(10px);animation:float 5s ease-in-out infinite}
-.orb.one{width:110px;height:125px;background:linear-gradient(145deg,#ff4d8d,#9a5cff);transform:rotate(-12deg);left:7%;top:20%}
-.orb.two{width:125px;height:135px;background:linear-gradient(145deg,#288dff,#5d5bff);right:5%;top:13%;animation-delay:-1.6s;transform:rotate(10deg)}
-.orb.three{width:112px;height:112px;background:linear-gradient(145deg,#27c98a,#1389a7);right:15%;bottom:8%;animation-delay:-3s;transform:rotate(9deg)}
-.orb.four{width:76px;height:76px;background:linear-gradient(145deg,#ffb44d,#ff5d70);left:12%;bottom:12%;font-size:30px;animation-delay:-2s}
-.center-badge{position:relative;z-index:2;width:190px;height:190px;border-radius:38px;background:linear-gradient(145deg,#202b49,#111728);border:1px solid #ffffff32;box-shadow:0 25px 90px #000a,0 0 60px #7868ff28;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-4deg)}
-.center-badge .spark{font-size:47px}.center-badge b{font-size:18px;letter-spacing:-.05em;margin-top:8px}.center-badge small{font:9px var(--mono);color:#aeb8d4;margin-top:5px;letter-spacing:.12em}
-.float-tag{position:absolute;z-index:3;background:#151c2c;border:1px solid #ffffff24;border-radius:12px;padding:10px 13px;font:9px var(--mono);color:#dbe3ff;box-shadow:0 12px 35px #0008}
-.float-tag.tag-a{top:8%;left:37%}.float-tag.tag-b{bottom:7%;left:34%}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-15px;position:relative;z-index:4}
-.stat{padding:22px 23px;border:1px solid #ffffff20;border-radius:19px;background:linear-gradient(145deg,#171d2bdf,#101522e8);box-shadow:0 14px 45px #0004;position:relative;overflow:hidden;transition:transform .22s,border-color .22s}
-.stat:hover{transform:translateY(-5px);border-color:#a58aff77}
-.stat:before{content:"";position:absolute;width:130px;height:130px;border-radius:50%;right:-55px;top:-65px;background:var(--glow);filter:blur(28px);opacity:.23}
-.stat-label{font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#aab2c7;position:relative}
-.stat-number{font-size:clamp(28px,4vw,43px);font-weight:900;letter-spacing:-.07em;margin-top:10px;position:relative}
-.stat-note{font-size:10px;color:#8993aa;margin-top:4px;position:relative}
-.stat:nth-child(1){--glow:var(--green)}.stat:nth-child(2){--glow:var(--pink)}.stat:nth-child(3){--glow:var(--blue)}
-.section{padding:105px 0 25px}.section-top{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:28px}
-.eyebrow{font:9px var(--mono);color:#a994ff;letter-spacing:.17em;text-transform:uppercase}
-h2{font-size:clamp(36px,5vw,58px);letter-spacing:-.08em;line-height:1;margin:12px 0 0}
-.section-intro{max-width:460px;color:#9da6bc;font-size:12px;line-height:1.85}
-.about-card{display:grid;grid-template-columns:1.1fr .9fr;gap:25px;padding:30px;border:1px solid #ffffff1c;border-radius:22px;background:linear-gradient(120deg,#151c2c,#101522)}
-.about-text{font-size:13px;line-height:2;color:#aab3c8}.about-text p{margin:0 0 13px}.about-text strong{color:#fff}
-.milestone{border-radius:18px;padding:25px;background:linear-gradient(135deg,#3d2d74,#1c315c 65%,#183d54);display:flex;flex-direction:column;justify-content:center;min-height:210px;position:relative;overflow:hidden}
-.milestone:after{content:"✦";position:absolute;font-size:150px;right:15px;top:-20px;color:#ffffff12}
-.milestone-label{font:9px var(--mono);letter-spacing:.14em;color:#d5d4ff;text-transform:uppercase;position:relative}
-.milestone-number{font-size:clamp(40px,6vw,68px);font-weight:900;letter-spacing:-.08em;margin:9px 0 0;position:relative}
-.milestone-note{font-size:11px;color:#d3d7ef;position:relative}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.info-card{border:1px solid #ffffff1b;border-radius:19px;padding:22px;background:#121827;min-height:180px;transition:transform .22s,border-color .22s}
-.info-card:hover{transform:translateY(-6px);border-color:#8b7aff80}
-.info-icon{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;font-size:21px;background:linear-gradient(135deg,#ff4d8d55,#7d6aff55);border:1px solid #ffffff1c}
-.info-card:nth-child(2) .info-icon{background:linear-gradient(135deg,#2d9dff55,#635dff55)}
-.info-card:nth-child(3) .info-icon{background:linear-gradient(135deg,#22c98a55,#1594a955)}
-.info-card h3{font-size:16px;margin:18px 0 7px;letter-spacing:-.04em}.info-card p{font-size:11px;line-height:1.8;color:#9da7bd;margin:0}
-.footer{margin-top:100px;border-top:1px solid var(--line);padding:25px 0 35px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#818ba3;font:9px var(--mono);letter-spacing:.1em}
-.footer a:hover{color:white}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
-@keyframes float{0%,100%{translate:0 0}50%{translate:0 -15px}}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.75)}}
-@media(max-width:760px){.wrap{width:calc(100% - 32px)}.nav{height:68px}.navlinks{gap:12px;font-size:7px}.nav-cta{padding:8px 10px}.hero{grid-template-columns:1fr;padding:65px 0 50px;gap:10px}.hero-art{min-height:300px;max-width:480px;width:100%;margin:auto}.orbit{width:270px;height:270px}.center-badge{width:155px;height:155px}.orb.one{width:85px;height:95px}.orb.two{width:95px;height:105px}.orb.three{width:85px;height:85px}.stats{margin-top:0;gap:9px}.stat{padding:16px 13px}.stat-number{font-size:clamp(21px,5vw,32px)}.stat-label{font-size:7px}.stat-note{font-size:8px}.section{padding-top:75px}.section-top{display:block}.section-intro{margin-top:17px}.about-card{grid-template-columns:1fr;padding:18px}.milestone{min-height:175px}.cards{grid-template-columns:1fr}.footer{margin-top:70px}}
-@media(max-width:390px){.navlinks{gap:8px}.navlinks a:nth-child(2){display:none}.stats{grid-template-columns:1fr}.stat{display:flex;align-items:center;justify-content:space-between}.stat-number{margin:0}.stat-note{display:none}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+:root{--bg:#08090d;--panel:#141720;--panel2:#1a1e29;--white:#f7f8fc;--muted:#a2a7b5;--line:#ffffff20;--pink:#ff527c;--blue:#55aaff;--green:#43e69a;--yellow:#ffd35b;--mono:'DM Mono',monospace;--font:'Nunito',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--bg);color:var(--white);font-family:var(--font);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.topo{position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:.32;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 650' fill='none'%3E%3Cg stroke='%238b91a4' stroke-opacity='.55' stroke-width='1'%3E%3Cpath d='M-40 115C40 30 100 30 145 75s20 115 90 125 80-90 150-90 80 100 155 95 65-100 135-100 85 65 130 45 80-80 140-70'/%3E%3Cpath d='M-40 135C40 50 100 50 145 95s20 115 90 125 80-90 150-90 80 100 155 95 65-100 135-100 85 65 130 45 80-80 140-70'/%3E%3Cpath d='M-40 155C40 70 100 70 145 115s20 115 90 125 80-90 150-90 80 100 155 95 65-100 135-100 85 65 130 45 80-80 140-70'/%3E%3Cpath d='M-30 510c90-90 160-75 190-25s5 95 75 100 80-85 145-75 70 85 140 75 70-85 140-75 90 70 150 35'/%3E%3Cpath d='M-30 530c90-90 160-75 190-25s5 95 75 100 80-85 145-75 70 85 140 75 70-85 140-75 90 70 150 35'/%3E%3Cpath d='M-30 550c90-90 160-75 190-25s5 95 75 100 80-85 145-75 70 85 140 75 70-85 140-75 90 70 150 35'/%3E%3C/g%3E%3C/svg%3E");background-size:900px 650px;background-position:center top}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 0%,#26395a35,transparent 48%),linear-gradient(180deg,#08090d55,#08090d 88%)}
+.wrap{width:min(1120px,calc(100% - 42px));margin:auto}
+header{height:68px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff1c;background:#08090d88;backdrop-filter:blur(12px)}
+.logo{font-size:17px;font-weight:1000;letter-spacing:-1px}.logo span{color:var(--pink)}
+nav{display:flex;align-items:center;gap:25px;font:9px var(--mono);letter-spacing:.06em;color:#c3c6d0}nav a:hover{color:white}
+.nav-cta{padding:8px 13px;border:1px solid #ffffff35;border-radius:8px;background:#ffffff0a;color:#fff}
+.hero{text-align:center;padding:65px 0 24px}
+.kicker{font:9px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#c2c7d5;display:inline-flex;align-items:center;gap:8px}
+.kicker i{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 10px var(--green);animation:pulse 1.6s infinite}
+h1{font-size:clamp(55px,9vw,104px);line-height:.98;letter-spacing:-.075em;margin:16px 0 7px;font-weight:1000}
+h1 .blue{background:linear-gradient(90deg,#59aaff,#a6caff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{font-size:13px;color:#b7bbc7;margin:0 auto;max-width:600px;line-height:1.7}
+.actions{display:flex;justify-content:center;gap:10px;margin-top:19px}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:10px 16px;border-radius:8px;font-size:10px;font-weight:900;transition:transform .18s,filter .18s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.btn-main{background:var(--pink);color:white;box-shadow:0 4px 0 #9d294b}
+.btn-alt{background:#171a24;border:1px solid #ffffff30}
+.feature{max-width:760px;margin:27px auto 0;padding:12px;border:1px solid #ffffff28;border-radius:16px;background:#10131cdd;box-shadow:0 18px 55px #0008;display:grid;grid-template-columns:1.02fr .98fr;gap:12px;align-items:stretch;text-align:left}
+.live-panel{background:#191e29;border:1px solid #ffffff12;border-radius:11px;padding:17px 18px;display:flex;flex-direction:column;justify-content:center}
+.live-label{font-size:10px;color:#bfc5d3;display:flex;align-items:center;gap:7px}.live-label i{width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 9px var(--green)}
+.live-number{font-size:clamp(42px,6vw,59px);font-weight:1000;letter-spacing:-3px;color:var(--green);line-height:1.12;margin:4px 0 9px}
+.mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.mini strong{display:block;font-size:17px;font-weight:1000;letter-spacing:-.5px}.mini span{font-size:8px;color:#9da5b5}
+.art-panel{min-height:135px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.thumb{position:absolute;width:37%;aspect-ratio:1/1.12;border-radius:12px;border:2px solid #151923;box-shadow:0 8px 18px #0009;object-fit:cover;background:#252c3a;transition:transform .25s}
+.thumb:nth-child(1){left:3%;transform:rotate(-12deg) translateY(7px);z-index:1}.thumb:nth-child(2){left:31%;top:1%;width:43%;z-index:3;transform:rotate(2deg)}.thumb:nth-child(3){right:2%;transform:rotate(11deg) translateY(9px);z-index:2}
+.art-panel:hover .thumb:nth-child(1){transform:rotate(-17deg) translate(-5px,0)}.art-panel:hover .thumb:nth-child(2){transform:rotate(0) translateY(-5px)}.art-panel:hover .thumb:nth-child(3){transform:rotate(16deg) translate(5px,0)}
+.caption{text-align:center;color:#9ca3b2;font:8px var(--mono);margin-top:9px}
+.quickstats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:760px;margin:20px auto 0}
+.qstat{padding:12px 14px;border:1px solid #ffffff1c;border-radius:10px;background:#10131bd9;text-align:left}
+.qstat span{font:8px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#9ea5b5}.qstat strong{display:block;font-size:21px;font-weight:1000;letter-spacing:-.8px;margin-top:3px}
+.section{padding:77px 0 0}.section-head{text-align:center;margin-bottom:23px}.tag{font:8px var(--mono);letter-spacing:.17em;color:#9cbcff;text-transform:uppercase}
+h2{font-size:clamp(29px,4vw,43px);letter-spacing:-.055em;margin:8px 0 5px;font-weight:1000}
+.section-sub{font-size:11px;color:#a7adbb;margin:0 auto;max-width:580px;line-height:1.7}
+.story{max-width:860px;margin:auto;display:grid;grid-template-columns:1.25fr .75fr;gap:12px}
+.story-copy,.milestone{border:1px solid #ffffff20;border-radius:12px;background:#11151fdf;padding:22px}
+.story-copy p{font-size:12px;color:#b5bbc8;line-height:1.85;margin:0 0 10px}.story-copy b{color:white}
+.milestone{background:linear-gradient(135deg,#263d66,#172b4a);display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.milestone:after{content:"✦";position:absolute;right:7px;top:-24px;font-size:125px;color:#ffffff15}
+.milestone small{font:8px var(--mono);letter-spacing:.1em;color:#c9d8f4;text-transform:uppercase}.milestone strong{font-size:48px;letter-spacing:-3px;font-weight:1000;margin:4px 0}.milestone span{font-size:10px;color:#c1cee3}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:860px;margin:auto}
+.project{border:1px solid #ffffff20;border-radius:12px;background:#141923;padding:18px;min-height:155px;transition:transform .2s,border-color .2s;position:relative;overflow:hidden}
+.project:hover{transform:translateY(-4px);border-color:#8cbcff88}
+.project:before{content:"";position:absolute;right:-28px;top:-32px;width:90px;height:90px;border-radius:50%;background:var(--accent);opacity:.18;filter:blur(15px)}
+.project:nth-child(1){--accent:var(--pink)}.project:nth-child(2){--accent:var(--blue)}.project:nth-child(3){--accent:var(--green)}
+.project-icon{font-size:25px}.project h3{font-size:14px;font-weight:1000;margin:10px 0 5px}.project p{font-size:10px;line-height:1.7;color:#a7adba;margin:0}
+footer{margin-top:70px;border-top:1px solid #ffffff1c;padding:20px 0 30px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#858d9d;font:8px var(--mono);letter-spacing:.08em}
+@keyframes pulse{50%{opacity:.4;transform:scale(.8)}}
+@media(max-width:700px){.wrap{width:calc(100% - 28px)}nav{gap:12px;font-size:8px}.hero{padding:55px 0 20px}.feature{grid-template-columns:1fr}.art-panel{min-height:135px}.quickstats{gap:6px}.qstat{padding:10px}.qstat strong{font-size:17px}.story{grid-template-columns:1fr}.project-grid{grid-template-columns:1fr}.section{padding-top:60px}}
+@media(max-width:390px){nav a:nth-child(2){display:none}.quickstats{grid-template-columns:1fr}.qstat{display:flex;justify-content:space-between;align-items:center}.qstat strong{margin:0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
-<body>
-<div class="wrap">
-<header class="nav">
-<a class="brand" href="#top"><span class="brand-mark">✦</span> zain.</a>
-<nav class="navlinks"><a href="#about">about</a><a href="#work">projects</a><a href="#stats">stats</a><a class="nav-cta" id="navRoblox" href="https://www.roblox.com/users/5844444498/profile" target="_blank" rel="noreferrer">Roblox ↗</a></nav>
-</header>
+<body><div class="topo"></div><div class="wrap">
+<header><a class="logo" href="#top">zain<span>.</span></a><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#stats">Track record</a><a class="nav-cta" id="robloxLink" href="https://www.roblox.com/users/5844444498/profile" target="_blank" rel="noreferrer">Roblox ↗</a></nav></header>
 <main id="top">
 <section class="hero">
-<div class="hero-copy">
-<div class="pill"><span class="pulse"></span> Independent Roblox developer</div>
-<h1>building<br><span class="grad">what's next.</span></h1>
-<p class="hero-desc">Hey, I'm <strong>Zain.</strong> I've spent years creating Roblox experiences, learning how to turn ideas into games people love. After a huge chapter, I'm starting fresh — taking everything I've learned and putting it into what's next.</p>
-<div class="hero-actions"><a class="btn btn-primary" href="#work">Explore my work <span>↗</span></a><a class="btn btn-secondary" href="#about">My story ↓</a></div>
+<div class="kicker"><i></i> Independent Roblox developer</div>
+<h1>Roblox games.<br><span class="blue">Big ideas.</span></h1>
+<p class="subtitle">I'm Zain — a Roblox developer with 400M+ visits across projects I've helped build. Previous chapter closed. Now I'm starting fresh.</p>
+<div class="actions"><a class="btn btn-main" href="#projects">Explore what's next ↗</a><a class="btn btn-alt" href="#about">My story</a></div>
+<div class="feature">
+<div class="live-panel"><div class="live-label"><i></i> Players in tracked games right now</div><div class="live-number" id="ccu">—</div><div class="mini-stats"><div class="mini"><strong id="visits">400M+</strong><span>portfolio visits</span></div><div class="mini"><strong id="games">—</strong><span>experiences</span></div><div class="mini"><strong>16</strong><span>groups</span></div></div></div>
+<div class="art-panel" id="artPanel"><div class="thumb" style="display:grid;place-items:center;font-size:36px">🎮</div><div class="thumb" style="display:grid;place-items:center;font-size:43px">🕹️</div><div class="thumb" style="display:grid;place-items:center;font-size:36px">🚀</div></div>
 </div>
-<div class="hero-art" aria-hidden="true">
-<div class="orbit"></div><div class="orb one">🎮</div><div class="orb two">🧊</div><div class="orb three">⚡</div><div class="orb four">🚀</div>
-<div class="center-badge"><div class="spark">✦</div><b>GAME DEV</b><small>ROBLOX CREATOR</small></div>
-<div class="float-tag tag-a">IDEAS → EXPERIENCES</div><div class="float-tag tag-b">NEXT CHAPTER ✦</div>
-</div>
+<div class="caption" id="lastUpdated">Live from Roblox · portfolio stats update automatically</div>
 </section>
-<section class="stats reveal" id="stats" aria-label="Live Roblox portfolio statistics">
-<div class="stat"><div class="stat-label"><span class="pulse"></span> Playing right now</div><div class="stat-number" data-count="ccu">—</div><div class="stat-note">Across tracked experiences</div></div>
-<div class="stat"><div class="stat-label">Career portfolio visits</div><div class="stat-number" data-count="visits">400M+</div><div class="stat-note">A milestone built over the years</div></div>
-<div class="stat"><div class="stat-label">Experiences tracked</div><div class="stat-number" data-count="games">—</div><div class="stat-note">Across my tracked groups</div></div>
-</section>
-<section class="section reveal" id="about">
-<div class="section-top"><div><div class="eyebrow">01 / the journey</div><h2>one chapter ends.<br>another begins.</h2></div><p class="section-intro">A lot of building, experimenting, late nights and lessons learned. Here's a little bit of the story so far.</p></div>
-<div class="about-card">
-<div class="about-text">
-<p>I've been creating games on Roblox for years. I previously worked on and co-owned multiple experiences, helping build projects that reached <strong>400 million+ visits.</strong></p>
-<p>Recently, I decided to step away from that chapter. I've handed over ownership of my previous games and left my co-owned projects behind.</p>
-<p>Now I'm starting fresh. New ideas, new projects, and a chance to build something that feels completely mine. <strong>This is the next chapter.</strong></p>
-</div>
-<div class="milestone"><div class="milestone-label">Previous chapter unlocked</div><div class="milestone-number">400M+</div><div class="milestone-note">career visits · and counting in the rear-view</div></div>
-</div>
-</section>
-<section class="section reveal" id="work">
-<div class="section-top"><div><div class="eyebrow">02 / what's next</div><h2>new ideas.<br>new worlds.</h2></div><p class="section-intro">I'm focused on creating new Roblox experiences from the ground up. This is where the next projects will live as they take shape.</p></div>
-<div class="cards">
-<article class="info-card"><div class="info-icon">🧪</div><h3>Experimenting</h3><p>Trying new mechanics, styles and ideas until something clicks.</p></article>
-<article class="info-card"><div class="info-icon">🛠️</div><h3>Building</h3><p>Turning concepts into polished, playable Roblox experiences.</p></article>
-<article class="info-card"><div class="info-icon">🌎</div><h3>What's next</h3><p>New projects are in progress. More to show when they're ready.</p></article>
-</div>
-</section>
+<section class="quickstats" id="stats"><div class="qstat"><span>Career visits</span><strong>400M+</strong></div><div class="qstat"><span>Playing now</span><strong id="ccuSmall">—</strong></div><div class="qstat"><span>Experiences tracked</span><strong id="gamesSmall">—</strong></div></section>
+<section class="section" id="about"><div class="section-head"><div class="tag">01 / A LITTLE ABOUT ME</div><h2>Built through experience.</h2><p class="section-sub">A few years of building, learning, experimenting, and figuring out what makes a Roblox game click.</p></div>
+<div class="story"><div class="story-copy"><p>I've been creating games on Roblox for years. I previously worked on and co-owned multiple experiences, helping build projects that reached <b>400 million+ visits.</b></p><p>Recently, I decided to step away from that chapter. I've handed over ownership of my previous games and left my co-owned projects behind.</p><p>Now I'm starting fresh — taking everything I've learned and putting it into new projects of my own.</p></div><div class="milestone"><small>Previous chapter · achievement unlocked</small><strong>400M+</strong><span>visits across past projects ✦</span></div></div></section>
+<section class="section" id="projects"><div class="section-head"><div class="tag">02 / WHAT'S NEXT</div><h2>New projects loading...</h2><p class="section-sub">I'm back to making things from scratch. New experiences will appear here when they're ready to show.</p></div>
+<div class="project-grid"><article class="project"><div class="project-icon">🧪</div><h3>Experimenting</h3><p>Testing mechanics, concepts and ideas until something feels right.</p></article><article class="project"><div class="project-icon">🛠️</div><h3>In development</h3><p>Building new Roblox experiences with everything I've learned so far.</p></article><article class="project"><div class="project-icon">🚀</div><h3>Coming soon</h3><p>More to share when there's something worth playing.</p></article></div></section>
 </main>
-<footer class="footer"><span>© <span id="year"></span> ZAIN · INDEPENDENT CREATOR</span><span><a id="footerRoblox" href="https://www.roblox.com/users/5844444498/profile" target="_blank" rel="noreferrer">ROBLOX PROFILE ↗</a> · <a href="#top">BACK TO TOP ↑</a></span></footer>
+<footer><span>© <span id="year"></span> ZAIN · ROBLOX DEVELOPER</span><span><a id="footerRoblox" href="https://www.roblox.com/users/5844444498/profile" target="_blank" rel="noreferrer">ROBLOX PROFILE ↗</a> · <a href="#top">BACK TO TOP ↑</a></span></footer>
 </div>
 <script src="./config.js"></script>
 <script>
-const $=s=>document.querySelector(s),fmt=n=>Number(n||0).toLocaleString('en-US');
-$('#year').textContent=new Date().getFullYear();
-const cfg=window.PORTFOLIO_CONFIG||{},profile=cfg.robloxProfileUrl||'https://www.roblox.com/users/5844444498/profile';
-$('#navRoblox').href=profile;$('#footerRoblox').href=profile;
+const $=id=>document.getElementById(id),fmt=n=>Number(n||0).toLocaleString('en-US');$('year').textContent=new Date().getFullYear();
+const cfg=window.PORTFOLIO_CONFIG||{},profile=cfg.robloxProfileUrl||'https://www.roblox.com/users/5844444498/profile';$('robloxLink').href=profile;$('footerRoblox').href=profile;
 const api=(cfg.workerUrl||'https://zainstats.seanscalesbusiness.workers.dev').replace(/\/+$/,'');
-function animateNumber(el,target,duration=1500){const start=Number(el.dataset.current||0),end=Number(target);if(!Number.isFinite(end))return;const startTime=performance.now();function frame(now){const p=Math.min((now-startTime)/duration,1),ease=1-Math.pow(1-p,4),value=Math.round(start+(end-start)*ease);el.textContent=fmt(value);if(p<1)requestAnimationFrame(frame);else{el.dataset.current=String(end);if(el.dataset.count==='visits')el.textContent=fmt(end)+'+'}}requestAnimationFrame(frame)}
-function reveal(){const nodes=document.querySelectorAll('.reveal');if(!('IntersectionObserver'in window)){nodes.forEach(n=>n.classList.add('visible'));return}const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});nodes.forEach(n=>io.observe(n))}
-reveal();
-async function loadStats(){try{const r=await fetch(api+'/api/stats',{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();animateNumber($('[data-count="ccu"]'),d.totalCcu||0);animateNumber($('[data-count="games"]'),d.gameCount||d.games?.length||0);const visitEl=$('[data-count="visits"]');animateNumber(visitEl,d.totalVisits||400000000);}catch(e){console.warn('Stats unavailable',e)}}
-loadStats();setInterval(loadStats,60000);
-</script>
-</body></html>
+function count(el,value){const target=Number(value)||0,start=Number(el.dataset.value||0),t=performance.now(),dur=1300;function step(now){let p=Math.min(1,(now-t)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(Math.round(start+(target-start)*e));if(p<1)requestAnimationFrame(step);else el.dataset.value=target}requestAnimationFrame(step)}
+async function thumbnails(games){try{const ids=games.slice().sort((a,b)=>(b.playing||0)-(a.playing||0)).slice(0,3).map(g=>g.id).filter(Boolean);if(!ids.length)return;const u='https://thumbnails.roblox.com/v1/games/multiget/thumbnails?universeIds='+ids.join(',')+'&countPerUniverse=1&size=256x256&format=Png&isCircular=false';const r=await fetch(u);if(!r.ok)return;const d=await r.json();const urls=d.data.map(x=>x.thumbnails&&x.thumbnails[0]&&x.thumbnails[0].imageUrl).filter(Boolean);const panel=$('artPanel');if(urls.length){panel.innerHTML='';urls.forEach(url=>{const img=document.createElement('img');img.className='thumb';img.src=url;img.alt='Roblox experience artwork';panel.appendChild(img)})}}catch(e){console.warn('Game thumbnails unavailable',e)}}
+async function update(){try{const r=await fetch(api+'/api/stats',{cache:'no-store'});if(!r.ok)throw Error(r.status);const d=await r.json();count($('ccu'),d.totalCcu);count($('ccuSmall'),d.totalCcu);count($('games'),d.gameCount||d.games?.length);count($('gamesSmall'),d.gameCount||d.games?.length);$('visits').textContent=fmt(d.totalVisits)+'+';$('lastUpdated').textContent='Live from Roblox · updated '+new Date(d.updatedAt||Date.now()).toLocaleString();if(d.games)thumbnails(d.games)}catch(e){console.warn('Portfolio stats unavailable',e)}}update();setInterval(update,60000);
+</script></body></html>
