@@ -77,7 +77,7 @@ body:after{content:"";position:fixed;z-index:-1;pointer-events:none;width:850px;
 <p class="hero-copy">I'm <strong>Zain.</strong> I've spent years building Roblox experiences, learning how to turn ideas into games people want to play. After a big chapter, I'm starting over — building something new, on my own terms.</p>
 <div class="hero-links"><a class="text-link" href="#about">About me ↓</a><a class="text-link" id="heroRoblox" href="https://www.roblox.com/users/5844444498/profile" target="_blank" rel="noreferrer">Roblox profile ↗</a></div>
 </section>
-<section class="metrics" aria-label="Live portfolio statistics">
+<section class="metrics" id="portfolio" aria-label="Live portfolio statistics">
 <div class="metric"><div class="metric-label"><span class="live-dot"></span>playing now</div><div class="metric-value" id="totalCcu">—</div></div>
 <div class="metric"><div class="metric-label">total portfolio visits</div><div class="metric-value" id="totalVisits">—</div></div>
 <div class="metric"><div class="metric-label">experiences tracked</div><div class="metric-value" id="gameCount">—</div></div>
@@ -101,11 +101,6 @@ body:after{content:"";position:fixed;z-index:-1;pointer-events:none;width:850px;
 <article class="work-card"><div class="tag">02 / creative direction</div><h3>Building what's next.</h3><p>Taking everything I've learned from previous projects and putting it into something new.</p></article>
 </div>
 </section>
-<section class="section" id="portfolio">
-<div class="portfolio-head"><div><div class="section-number">03 / live data</div><h2>portfolio activity.</h2><p class="work-intro">A live snapshot of public Roblox activity across the groups and experiences currently tracked by my stats system.</p></div><div class="status" id="status">CONNECTING…</div></div>
-<div class="game-list" id="gameList"><div class="empty">Loading portfolio data…</div></div>
-<div class="notice" id="updated">Stats refresh automatically every 60 seconds. Individual experience titles remain private.</div>
-</section>
 </main>
 <footer class="footer"><span>© <span id="year"></span> ZAIN · INDEPENDENT CREATOR</span><span><a id="footerRoblox" href="https://www.roblox.com/users/5844444498/profile" target="_blank" rel="noreferrer">ROBLOX PROFILE ↗</a> · <a href="#top">BACK TO TOP ↑</a></span></footer>
 </div>
@@ -115,8 +110,7 @@ const $=id=>document.getElementById(id);const fmt=n=>Number(n||0).toLocaleString
 const cfg=window.PORTFOLIO_CONFIG||{};const profile=cfg.robloxProfileUrl||'https://www.roblox.com/users/5844444498/profile';
 ['navRoblox','heroRoblox','footerRoblox'].forEach(id=>$(id).href=profile);
 const api=(cfg.workerUrl||'https://zainstats.seanscalesbusiness.workers.dev').replace(/\/+$/,'');
-function renderGames(games){if(!games.length){$('gameList').innerHTML='<div class="empty">No public experiences were returned. Try refreshing later.</div>';return;}$('gameList').innerHTML=games.slice().sort((a,b)=>(b.playing||0)-(a.playing||0)).map((g,i)=>`<div class="game"><div><div class="gname">Private experience ${String(i+1).padStart(2,'0')}</div><div class="gmeta">TITLE HIDDEN · ${fmt(g.visits)} LIFETIME VISITS</div></div><div class="gplayers"><div class="gnum">${fmt(g.playing)}</div><div class="gunit">PLAYING NOW</div></div></div>`).join('');}
-async function load(){try{$('status').textContent='UPDATING…';const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),12000);const res=await fetch(api+'/api/stats',{cache:'no-store',signal:controller.signal});clearTimeout(timer);if(!res.ok)throw new Error('HTTP '+res.status);const data=await res.json();if(!Array.isArray(data.games))throw new Error('Unexpected stats response');$('totalCcu').textContent=fmt(data.totalCcu);$('totalVisits').textContent=fmt(data.totalVisits);$('gameCount').textContent=fmt(data.games.length);renderGames(data.games);$('status').innerHTML='<span class="live-dot"></span> LIVE DATA';$('updated').textContent='Last updated '+new Date(data.updatedAt||Date.now()).toLocaleString()+' · Refreshes every 60 seconds.';}catch(e){$('status').textContent='DATA UNAVAILABLE';$('updated').textContent='Could not load live stats right now. The page will retry automatically.';if($('totalCcu').textContent==='—')$('gameList').innerHTML='<div class="empty">Live stats are temporarily unavailable. The rest of the portfolio is still here.</div>';}}
+async function load(){try{const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),12000);const res=await fetch(api+'/api/stats',{cache:'no-store',signal:controller.signal});clearTimeout(timer);if(!res.ok)throw new Error('HTTP '+res.status);const data=await res.json();if(!Array.isArray(data.games))throw new Error('Unexpected stats response');$('totalCcu').textContent=fmt(data.totalCcu);$('totalVisits').textContent=fmt(data.totalVisits);$('gameCount').textContent=fmt(data.games.length);}catch(e){console.warn('Portfolio stats unavailable:',e);}}
 load();setInterval(load,60000);
 </script>
 </body></html>
