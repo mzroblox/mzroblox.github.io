@@ -3,102 +3,122 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090909">
-<meta name="description" content="Zain — independent Roblox developer. Previous work, new projects, and live portfolio statistics.">
-<title>Zain — Roblox Developer</title>
+<meta name="theme-color" content="#090b14">
+<meta name="description" content="Zain — Roblox game developer. 400M+ career visits, past projects and what's next.">
+<title>Zain — Roblox Developer Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#090909;--fg:#f5f5f5;--muted:#999;--line:#292929;--accent:#b9a0ff;--mono:'DM Mono',monospace;--sans:Manrope,Arial,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);overflow-x:hidden}a{color:inherit;text-decoration:none}
-body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.18;background-image:radial-gradient(#aaa 0.55px,transparent .7px);background-size:22px 22px;mask-image:linear-gradient(to bottom,#000,transparent 85%)}
-body:after{content:"";position:fixed;z-index:-1;pointer-events:none;width:850px;height:500px;left:50%;top:-330px;transform:translateX(-50%);background:radial-gradient(ellipse,#b9a0ff12,transparent 68%)}
-.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
-.brand{font-size:17px;font-weight:900;letter-spacing:-.06em}.brand span{color:var(--accent)}
-.navlinks{display:flex;gap:26px;align-items:center;font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#aaa}
-.navlinks a:hover,.nav-profile:hover{color:var(--accent)}
-.nav-profile{color:var(--accent)}
-.hero{min-height:590px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:90px 0 78px}
-.kicker{font:9px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:#aaa}
-.kicker:before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--accent);margin:0 9px 1px 0}
-.hero h1{font-size:clamp(70px,12vw,146px);line-height:.98;letter-spacing:-.095em;font-weight:900;margin:24px 0 20px;max-width:100%;overflow-wrap:break-word}
-.hero h1 span{color:var(--accent)}
-.hero-copy{max-width:660px;margin:0 auto;color:#aaa;font-size:13px;line-height:1.9}
-.hero-copy strong{color:#f4f4f4}
-.hero-links{display:flex;justify-content:center;gap:22px;margin-top:25px}
-.text-link{font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#ddd;border-bottom:1px solid #555;padding-bottom:5px}
-.text-link:hover{color:var(--accent);border-color:var(--accent)}
-.metrics{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:27px 0 30px}
-.metric{padding:0 30px;border-left:1px solid var(--line)}.metric:first-child{border:0;padding-left:0}
-.metric-label{font:9px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:#888;margin-bottom:9px}
-.metric-value{font-size:clamp(25px,3.2vw,38px);font-weight:900;letter-spacing:-.065em;white-space:nowrap}
-.live-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#9be6b8;margin:0 7px 1px 0;box-shadow:0 0 9px #9be6b866}
-.section{padding:88px 0;border-bottom:1px solid var(--line)}
-.section-head{margin-bottom:32px}
-.section-number{font:9px var(--mono);letter-spacing:.16em;color:var(--accent);text-transform:uppercase}
-.section h2{font-size:clamp(36px,6vw,64px);letter-spacing:-.075em;line-height:1;margin:13px 0 0}
-.about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:9%;align-items:center}
-.about-copy{max-width:690px;color:#aaa;font-size:14px;line-height:1.95}
-.about-copy p{margin:0 0 16px}.about-copy strong{color:#f3f3f3}
-.about-aside{border-left:1px solid var(--accent);padding:8px 0 8px 25px}
-.aside-big{font-size:clamp(38px,5vw,58px);font-weight:900;letter-spacing:-.08em}
-.aside-label{font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-top:5px}
-.aside-note{font-size:12px;line-height:1.8;color:#888;max-width:280px;margin-top:15px}
-.work-intro{color:#999;font-size:13px;line-height:1.85;max-width:600px;margin:15px 0 27px}
-.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.work-card{border:1px solid #303030;background:#ffffff03;padding:25px;min-height:145px}
-.work-card .tag{font:9px var(--mono);color:var(--accent);letter-spacing:.13em;text-transform:uppercase}
-.work-card h3{font-size:21px;letter-spacing:-.05em;margin:17px 0 8px}
-.work-card p{font-size:12px;line-height:1.8;color:#999;margin:0;max-width:480px}
-.portfolio-head{display:flex;justify-content:space-between;align-items:end;gap:20px}
-.status{font:9px var(--mono);letter-spacing:.1em;color:#999;white-space:nowrap}
-.game-list{margin-top:27px;border-top:1px solid var(--line)}
-.game{display:flex;justify-content:space-between;align-items:center;padding:16px 3px;border-bottom:1px solid var(--line);gap:20px}
-.gname{font-size:12px;font-weight:700}.gmeta{font:9px var(--mono);color:#777;margin-top:5px}
-.gplayers{text-align:right}.gnum{font-size:17px;font-weight:800}.gunit{font:8px var(--mono);color:#777;letter-spacing:.1em}
-.empty{padding:24px 0;color:#888;font-size:12px;line-height:1.8}
-.notice{font:9px var(--mono);color:#777;margin-top:16px;line-height:1.8}
-.footer{padding:25px 0 34px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#777;font:9px var(--mono);letter-spacing:.08em}
-.footer a:hover{color:var(--accent)}
-@media(max-width:700px){.wrap{width:calc(100% - 34px)}.nav{height:66px}.navlinks{gap:13px;font-size:8px}.hero{min-height:510px;padding:75px 0 60px}.hero h1{font-size:clamp(62px,15vw,100px)}.hero-copy{font-size:12px}.metrics{gap:15px}.metric{padding:0 12px}.metric-value{font-size:clamp(19px,5vw,27px)}.metric-label{font-size:7px}.section{padding:65px 0}.about-grid{grid-template-columns:1fr;gap:25px}.about-aside{padding:15px 0 15px 20px}.work-grid{grid-template-columns:1fr}.portfolio-head{align-items:start;flex-direction:column}.footer{font-size:8px}}
-@media(max-width:390px){.navlinks{gap:9px;font-size:7px}.metrics{grid-template-columns:1fr;gap:17px}.metric{border:0;padding:0}.metric:first-child{padding-left:0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+:root{color-scheme:dark;--bg:#090b14;--panel:#111522;--panel2:#151b2b;--fg:#f7f8ff;--muted:#a0a8bd;--line:#ffffff18;--pink:#ff4d8d;--blue:#59a8ff;--purple:#9b7bff;--green:#4ce6a0;--mono:'DM Mono',monospace;--sans:Manrope,Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 12% 10%,#4d75ff20,transparent 32%),radial-gradient(ellipse at 88% 24%,#ff4d8d18,transparent 30%),radial-gradient(ellipse at 50% 90%,#8b62ff13,transparent 35%)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.16;background-image:radial-gradient(#aab8e8 0.7px,transparent .8px);background-size:24px 24px;mask-image:linear-gradient(#000,transparent 90%)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 42px));margin:auto}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:17px;letter-spacing:-.06em}.brand-mark{width:29px;height:29px;border-radius:10px;background:linear-gradient(135deg,var(--pink),var(--purple) 55%,var(--blue));display:grid;place-items:center;box-shadow:0 5px 22px #875fff55;font-size:14px}
+.navlinks{display:flex;gap:25px;align-items:center;font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#b0b7c9}.navlinks a:hover{color:white}
+.nav-cta{padding:10px 15px;border:1px solid #ffffff30;border-radius:999px;background:#ffffff09;color:white}
+.hero{position:relative;min-height:620px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px;padding:72px 0 80px}
+.hero-copy{position:relative;z-index:1}.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #ffffff22;border-radius:999px;background:#ffffff08;color:#c6cce0;font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.pulse{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 12px var(--green);animation:pulse 1.8s infinite}
+h1{font-size:clamp(64px,9vw,112px);line-height:.91;letter-spacing:-.095em;margin:24px 0 20px;font-weight:900}
+h1 .grad{background:linear-gradient(100deg,#fff 5%,#b9c9ff 45%,#ff8db7 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-desc{max-width:570px;color:#aeb6ca;font-size:14px;line-height:1.9}.hero-desc strong{color:#fff}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 18px;border-radius:13px;font-size:11px;font-weight:800;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-3px)}.btn-primary{background:linear-gradient(105deg,var(--pink),#9c68ff);box-shadow:0 8px 28px #bd4dba35}.btn-secondary{background:#ffffff0b;border:1px solid #ffffff25}
+.hero-art{min-height:390px;position:relative;display:grid;place-items:center}
+.orbit{position:absolute;width:340px;height:340px;border:1px solid #a9a8ff22;border-radius:50%;animation:spin 28s linear infinite}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #ff83b42b;border-radius:50%;inset:28px}.orbit:after{inset:65px;border-color:#65b6ff28}
+.orb{position:absolute;border-radius:22px;display:grid;place-items:center;font-size:40px;box-shadow:0 18px 45px #0008;border:1px solid #ffffff30;backdrop-filter:blur(10px);animation:float 5s ease-in-out infinite}
+.orb.one{width:110px;height:125px;background:linear-gradient(145deg,#ff4d8d,#9a5cff);transform:rotate(-12deg);left:7%;top:20%}
+.orb.two{width:125px;height:135px;background:linear-gradient(145deg,#288dff,#5d5bff);right:5%;top:13%;animation-delay:-1.6s;transform:rotate(10deg)}
+.orb.three{width:112px;height:112px;background:linear-gradient(145deg,#27c98a,#1389a7);right:15%;bottom:8%;animation-delay:-3s;transform:rotate(9deg)}
+.orb.four{width:76px;height:76px;background:linear-gradient(145deg,#ffb44d,#ff5d70);left:12%;bottom:12%;font-size:30px;animation-delay:-2s}
+.center-badge{position:relative;z-index:2;width:190px;height:190px;border-radius:38px;background:linear-gradient(145deg,#202b49,#111728);border:1px solid #ffffff32;box-shadow:0 25px 90px #000a,0 0 60px #7868ff28;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-4deg)}
+.center-badge .spark{font-size:47px}.center-badge b{font-size:18px;letter-spacing:-.05em;margin-top:8px}.center-badge small{font:9px var(--mono);color:#aeb8d4;margin-top:5px;letter-spacing:.12em}
+.float-tag{position:absolute;z-index:3;background:#151c2c;border:1px solid #ffffff24;border-radius:12px;padding:10px 13px;font:9px var(--mono);color:#dbe3ff;box-shadow:0 12px 35px #0008}
+.float-tag.tag-a{top:8%;left:37%}.float-tag.tag-b{bottom:7%;left:34%}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-15px;position:relative;z-index:4}
+.stat{padding:22px 23px;border:1px solid #ffffff20;border-radius:19px;background:linear-gradient(145deg,#171d2bdf,#101522e8);box-shadow:0 14px 45px #0004;position:relative;overflow:hidden;transition:transform .22s,border-color .22s}
+.stat:hover{transform:translateY(-5px);border-color:#a58aff77}
+.stat:before{content:"";position:absolute;width:130px;height:130px;border-radius:50%;right:-55px;top:-65px;background:var(--glow);filter:blur(28px);opacity:.23}
+.stat-label{font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#aab2c7;position:relative}
+.stat-number{font-size:clamp(28px,4vw,43px);font-weight:900;letter-spacing:-.07em;margin-top:10px;position:relative}
+.stat-note{font-size:10px;color:#8993aa;margin-top:4px;position:relative}
+.stat:nth-child(1){--glow:var(--green)}.stat:nth-child(2){--glow:var(--pink)}.stat:nth-child(3){--glow:var(--blue)}
+.section{padding:105px 0 25px}.section-top{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:28px}
+.eyebrow{font:9px var(--mono);color:#a994ff;letter-spacing:.17em;text-transform:uppercase}
+h2{font-size:clamp(36px,5vw,58px);letter-spacing:-.08em;line-height:1;margin:12px 0 0}
+.section-intro{max-width:460px;color:#9da6bc;font-size:12px;line-height:1.85}
+.about-card{display:grid;grid-template-columns:1.1fr .9fr;gap:25px;padding:30px;border:1px solid #ffffff1c;border-radius:22px;background:linear-gradient(120deg,#151c2c,#101522)}
+.about-text{font-size:13px;line-height:2;color:#aab3c8}.about-text p{margin:0 0 13px}.about-text strong{color:#fff}
+.milestone{border-radius:18px;padding:25px;background:linear-gradient(135deg,#3d2d74,#1c315c 65%,#183d54);display:flex;flex-direction:column;justify-content:center;min-height:210px;position:relative;overflow:hidden}
+.milestone:after{content:"✦";position:absolute;font-size:150px;right:15px;top:-20px;color:#ffffff12}
+.milestone-label{font:9px var(--mono);letter-spacing:.14em;color:#d5d4ff;text-transform:uppercase;position:relative}
+.milestone-number{font-size:clamp(40px,6vw,68px);font-weight:900;letter-spacing:-.08em;margin:9px 0 0;position:relative}
+.milestone-note{font-size:11px;color:#d3d7ef;position:relative}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.info-card{border:1px solid #ffffff1b;border-radius:19px;padding:22px;background:#121827;min-height:180px;transition:transform .22s,border-color .22s}
+.info-card:hover{transform:translateY(-6px);border-color:#8b7aff80}
+.info-icon{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;font-size:21px;background:linear-gradient(135deg,#ff4d8d55,#7d6aff55);border:1px solid #ffffff1c}
+.info-card:nth-child(2) .info-icon{background:linear-gradient(135deg,#2d9dff55,#635dff55)}
+.info-card:nth-child(3) .info-icon{background:linear-gradient(135deg,#22c98a55,#1594a955)}
+.info-card h3{font-size:16px;margin:18px 0 7px;letter-spacing:-.04em}.info-card p{font-size:11px;line-height:1.8;color:#9da7bd;margin:0}
+.footer{margin-top:100px;border-top:1px solid var(--line);padding:25px 0 35px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#818ba3;font:9px var(--mono);letter-spacing:.1em}
+.footer a:hover{color:white}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -15px}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.75)}}
+@media(max-width:760px){.wrap{width:calc(100% - 32px)}.nav{height:68px}.navlinks{gap:12px;font-size:7px}.nav-cta{padding:8px 10px}.hero{grid-template-columns:1fr;padding:65px 0 50px;gap:10px}.hero-art{min-height:300px;max-width:480px;width:100%;margin:auto}.orbit{width:270px;height:270px}.center-badge{width:155px;height:155px}.orb.one{width:85px;height:95px}.orb.two{width:95px;height:105px}.orb.three{width:85px;height:85px}.stats{margin-top:0;gap:9px}.stat{padding:16px 13px}.stat-number{font-size:clamp(21px,5vw,32px)}.stat-label{font-size:7px}.stat-note{font-size:8px}.section{padding-top:75px}.section-top{display:block}.section-intro{margin-top:17px}.about-card{grid-template-columns:1fr;padding:18px}.milestone{min-height:175px}.cards{grid-template-columns:1fr}.footer{margin-top:70px}}
+@media(max-width:390px){.navlinks{gap:8px}.navlinks a:nth-child(2){display:none}.stats{grid-template-columns:1fr}.stat{display:flex;align-items:center;justify-content:space-between}.stat-number{margin:0}.stat-note{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header class="nav"><a class="brand" href="#top">zain<span>.</span></a><nav class="navlinks"><a href="#about">about</a><a href="#work">work</a><a href="#portfolio">stats</a><a class="nav-profile" id="navRoblox" href="https://www.roblox.com/users/5844444498/profile" target="_blank" rel="noreferrer">roblox ↗</a></nav></header>
+<header class="nav">
+<a class="brand" href="#top"><span class="brand-mark">✦</span> zain.</a>
+<nav class="navlinks"><a href="#about">about</a><a href="#work">projects</a><a href="#stats">stats</a><a class="nav-cta" id="navRoblox" href="https://www.roblox.com/users/5844444498/profile" target="_blank" rel="noreferrer">Roblox ↗</a></nav>
+</header>
 <main id="top">
 <section class="hero">
-<div class="kicker">Independent Roblox developer</div>
-<h1>my portfolio<span>.</span></h1>
-<p class="hero-copy">I'm <strong>Zain.</strong> I've spent years building Roblox experiences, learning how to turn ideas into games people want to play. After a big chapter, I'm starting over — building something new, on my own terms.</p>
-<div class="hero-links"><a class="text-link" href="#about">About me ↓</a><a class="text-link" id="heroRoblox" href="https://www.roblox.com/users/5844444498/profile" target="_blank" rel="noreferrer">Roblox profile ↗</a></div>
+<div class="hero-copy">
+<div class="pill"><span class="pulse"></span> Independent Roblox developer</div>
+<h1>building<br><span class="grad">what's next.</span></h1>
+<p class="hero-desc">Hey, I'm <strong>Zain.</strong> I've spent years creating Roblox experiences, learning how to turn ideas into games people love. After a huge chapter, I'm starting fresh — taking everything I've learned and putting it into what's next.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#work">Explore my work <span>↗</span></a><a class="btn btn-secondary" href="#about">My story ↓</a></div>
+</div>
+<div class="hero-art" aria-hidden="true">
+<div class="orbit"></div><div class="orb one">🎮</div><div class="orb two">🧊</div><div class="orb three">⚡</div><div class="orb four">🚀</div>
+<div class="center-badge"><div class="spark">✦</div><b>GAME DEV</b><small>ROBLOX CREATOR</small></div>
+<div class="float-tag tag-a">IDEAS → EXPERIENCES</div><div class="float-tag tag-b">NEXT CHAPTER ✦</div>
+</div>
 </section>
-<section class="metrics" id="portfolio" aria-label="Live portfolio statistics">
-<div class="metric"><div class="metric-label"><span class="live-dot"></span>playing now</div><div class="metric-value" id="totalCcu">—</div></div>
-<div class="metric"><div class="metric-label">total portfolio visits</div><div class="metric-value" id="totalVisits">—</div></div>
-<div class="metric"><div class="metric-label">experiences tracked</div><div class="metric-value" id="gameCount">—</div></div>
+<section class="stats reveal" id="stats" aria-label="Live Roblox portfolio statistics">
+<div class="stat"><div class="stat-label"><span class="pulse"></span> Playing right now</div><div class="stat-number" data-count="ccu">—</div><div class="stat-note">Across tracked experiences</div></div>
+<div class="stat"><div class="stat-label">Career portfolio visits</div><div class="stat-number" data-count="visits">400M+</div><div class="stat-note">A milestone built over the years</div></div>
+<div class="stat"><div class="stat-label">Experiences tracked</div><div class="stat-number" data-count="games">—</div><div class="stat-note">Across my tracked groups</div></div>
 </section>
-<section class="section" id="about">
-<div class="section-head"><div class="section-number">01 / a little background</div><h2>hello, i'm zain.</h2></div>
-<div class="about-grid">
-<div class="about-copy">
-<p>I've been creating games on Roblox for years. I previously worked on and co-owned multiple experiences, helping build projects that reached <strong>hundreds of millions of visits.</strong></p>
-<p>Recently, I made the decision to step away from that chapter. I've handed over ownership of my previous games and left my co-owned projects behind.</p>
+<section class="section reveal" id="about">
+<div class="section-top"><div><div class="eyebrow">01 / the journey</div><h2>one chapter ends.<br>another begins.</h2></div><p class="section-intro">A lot of building, experimenting, late nights and lessons learned. Here's a little bit of the story so far.</p></div>
+<div class="about-card">
+<div class="about-text">
+<p>I've been creating games on Roblox for years. I previously worked on and co-owned multiple experiences, helping build projects that reached <strong>400 million+ visits.</strong></p>
+<p>Recently, I decided to step away from that chapter. I've handed over ownership of my previous games and left my co-owned projects behind.</p>
 <p>Now I'm starting fresh. New ideas, new projects, and a chance to build something that feels completely mine. <strong>This is the next chapter.</strong></p>
 </div>
-<aside class="about-aside"><div class="aside-big">new era.</div><div class="aside-label">same passion. fresh start.</div><p class="aside-note">The previous projects got me here. The next ones are what I'm excited about.</p></aside>
+<div class="milestone"><div class="milestone-label">Previous chapter unlocked</div><div class="milestone-number">400M+</div><div class="milestone-note">career visits · and counting in the rear-view</div></div>
 </div>
 </section>
-<section class="section" id="work">
-<div class="section-head"><div class="section-number">02 / current direction</div><h2>what's next.</h2></div>
-<p class="work-intro">I'm focused on creating new Roblox experiences from the ground up. This space will grow as new projects take shape — new ideas, new systems, and work I'm building now.</p>
-<div class="work-grid">
-<article class="work-card"><div class="tag">01 / new projects</div><h3>Starting fresh.</h3><p>New Roblox experiences are in development. I'll share showcases, gameplay, and details here as they're ready.</p></article>
-<article class="work-card"><div class="tag">02 / creative direction</div><h3>Building what's next.</h3><p>Taking everything I've learned from previous projects and putting it into something new.</p></article>
+<section class="section reveal" id="work">
+<div class="section-top"><div><div class="eyebrow">02 / what's next</div><h2>new ideas.<br>new worlds.</h2></div><p class="section-intro">I'm focused on creating new Roblox experiences from the ground up. This is where the next projects will live as they take shape.</p></div>
+<div class="cards">
+<article class="info-card"><div class="info-icon">🧪</div><h3>Experimenting</h3><p>Trying new mechanics, styles and ideas until something clicks.</p></article>
+<article class="info-card"><div class="info-icon">🛠️</div><h3>Building</h3><p>Turning concepts into polished, playable Roblox experiences.</p></article>
+<article class="info-card"><div class="info-icon">🌎</div><h3>What's next</h3><p>New projects are in progress. More to show when they're ready.</p></article>
 </div>
 </section>
 </main>
@@ -106,11 +126,15 @@ body:after{content:"";position:fixed;z-index:-1;pointer-events:none;width:850px;
 </div>
 <script src="./config.js"></script>
 <script>
-const $=id=>document.getElementById(id);const fmt=n=>Number(n||0).toLocaleString('en-US');$('year').textContent=new Date().getFullYear();
-const cfg=window.PORTFOLIO_CONFIG||{};const profile=cfg.robloxProfileUrl||'https://www.roblox.com/users/5844444498/profile';
-['navRoblox','heroRoblox','footerRoblox'].forEach(id=>$(id).href=profile);
+const $=s=>document.querySelector(s),fmt=n=>Number(n||0).toLocaleString('en-US');
+$('#year').textContent=new Date().getFullYear();
+const cfg=window.PORTFOLIO_CONFIG||{},profile=cfg.robloxProfileUrl||'https://www.roblox.com/users/5844444498/profile';
+$('#navRoblox').href=profile;$('#footerRoblox').href=profile;
 const api=(cfg.workerUrl||'https://zainstats.seanscalesbusiness.workers.dev').replace(/\/+$/,'');
-async function load(){try{const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),12000);const res=await fetch(api+'/api/stats',{cache:'no-store',signal:controller.signal});clearTimeout(timer);if(!res.ok)throw new Error('HTTP '+res.status);const data=await res.json();if(!Array.isArray(data.games))throw new Error('Unexpected stats response');$('totalCcu').textContent=fmt(data.totalCcu);$('totalVisits').textContent=fmt(data.totalVisits);$('gameCount').textContent=fmt(data.games.length);}catch(e){console.warn('Portfolio stats unavailable:',e);}}
-load();setInterval(load,60000);
+function animateNumber(el,target,duration=1500){const start=Number(el.dataset.current||0),end=Number(target);if(!Number.isFinite(end))return;const startTime=performance.now();function frame(now){const p=Math.min((now-startTime)/duration,1),ease=1-Math.pow(1-p,4),value=Math.round(start+(end-start)*ease);el.textContent=fmt(value);if(p<1)requestAnimationFrame(frame);else{el.dataset.current=String(end);if(el.dataset.count==='visits')el.textContent=fmt(end)+'+'}}requestAnimationFrame(frame)}
+function reveal(){const nodes=document.querySelectorAll('.reveal');if(!('IntersectionObserver'in window)){nodes.forEach(n=>n.classList.add('visible'));return}const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});nodes.forEach(n=>io.observe(n))}
+reveal();
+async function loadStats(){try{const r=await fetch(api+'/api/stats',{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();animateNumber($('[data-count="ccu"]'),d.totalCcu||0);animateNumber($('[data-count="games"]'),d.gameCount||d.games?.length||0);const visitEl=$('[data-count="visits"]');animateNumber(visitEl,d.totalVisits||400000000);}catch(e){console.warn('Stats unavailable',e)}}
+loadStats();setInterval(loadStats,60000);
 </script>
 </body></html>
